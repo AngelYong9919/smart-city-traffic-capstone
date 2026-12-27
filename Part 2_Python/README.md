@@ -1,4 +1,4 @@
-Part 2 – Python: Building a Reproducible Traffic Analytics Pipeline
+# Part 2 – Python: Building a Reproducible Traffic Analytics Pipeline
 
 ## 1. Project Overview
 
@@ -22,15 +22,14 @@ The dataset includes traffic volume, temperature, rainfall, snowfall, cloud cove
 
 | Folder | Description |
 |---|---|
-| `part1_data_analytics` | SQL queries, statistical analysis, probability analysis and the Power BI dashboard. |
 | `part2_python` | Python scripts, the Task 4 notebook and project requirements. |
-| `part2_python/pipeline` | Cleans the traffic data by removing duplicates, detecting outliers and correcting invalid readings. |
-| `part2_python/feature_engineering` | Creates and selects features to prepare the dataset for machine learning. |
-| `part2_python/visualisation` | Uses Matplotlib to plot traffic volume, congestion, weather and temperature patterns. |
+| `part2_python/pipeline.py` | Cleans the traffic data by removing duplicates, detecting outliers and correcting invalid readings. |
+| `part2_python/feature_engineering.py` | Creates and selects features to prepare the dataset for machine learning. |
+| `part2_python/visualisation.py` | Uses Matplotlib to plot traffic volume, congestion, weather and temperature patterns. |
 | `part2_python/figures` | Stores the four charts generated in Task 3 for analysis and presentation. |
-| `part2_python/CLI` | Provides an interactive application to look up traffic, identify peak hours, compare weekdays and weekends, and recommend quieter travel times. |
+| `part2_python/CLI.py` | Provides an interactive application to look up traffic, identify peak hours, compare weekdays and weekends, and recommend quieter travel times. |
 | `part2_python/logs` | Stores execution logs for Tasks 1 to 4. |
-| `part2_python/README` | Provides an overview of Part 2 and instructions for running and reviewing all four tasks. |
+| `part2_python/README.md` | Provides an overview of Part 2 and instructions for running and reviewing all four tasks. |
 
 ## 4. Part 2 – Python: Building a Reproducible Traffic Analytics Pipeline
 
@@ -78,9 +77,9 @@ The `Metro_Interstate_Traffic_Volume.csv` is the original input for Part 2. Task
 
 ## 7. How to Review Part 2
 
-1. **Open the project in Google Colab.** Extract the Part 2 ZIP, upload .py file with respective task to Google Colab drive.  
+1. **Open the project in Google Colab.** Extract the Part 2 ZIP file and open Google Colab. Upload the Python scripts to the working directory and place the original Metro_Interstate_Traffic_Volume.csv dataset in the sample_data folder within the same working directory. Maintain the original filenames and folder structure. Run Tasks 1 to 4 sequentially within the same Colab session so that the output from each preceding task is available for subsequent analysis.  
 
-2. **Run Tasks 1 and 2 in sequence.** Run `!python pipeline.py` in a new cell. Once it finishes successfully, run `!python feature_engineering.py` in the next cell. Task 1 saves the cleaned CSV as `sample_data/processed/traffic_clean.csv`. Task 2 uses it to generate the features for Tasks 3 and 4.
+2. **Run Tasks 1 and 2 in sequence.** Run `!python pipeline.py` in a new cell. Once it finishes successfully, run `!python feature_engineering.py` in the next cell. Task 1 saves the cleaned CSV as `sample_data/traffic_clean.csv`. Task 2 uses it to generate the features for Tasks 3 and 4.
 
 3. **Review the four charts.** Run `!python visualizations.py`. In the **Files** panel, open `part2_python/figures` to review the hourly traffic patterns, congestion heatmap, weather comparison and temperature analysis.
 
