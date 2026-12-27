@@ -68,7 +68,7 @@ For example, between 06:00 and 10:00 on Mondays, the hour starting at 09:00 aver
 
 ## 6. Dataset
 
-The [Metro Interstate Traffic Volume dataset](sample_data/Metro_Interstate_Traffic_Volume.csv) is the original input for Part 2. Tasks 1 and 2 generate the following files under `sample_data`.
+The `Metro_Interstate_Traffic_Volume.csv` is the original input for Part 2. Tasks 1 and 2 generate the following files under `sample_data`.
 
 | File | Description |
 |---|---|
