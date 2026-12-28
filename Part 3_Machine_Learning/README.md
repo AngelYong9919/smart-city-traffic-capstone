@@ -25,18 +25,18 @@ The `Part 3_Machine_Learning/` folder contains the Python scripts for Tasks 1 to
 
 | File | Description |
 |---|---|
-| [README.md](README.md) | Explains the project structure, required inputs and steps for running each task. |
-| [task1a_classification_logging.py](task1a_classification_logging.py) | Compares logistic regression and random forest for identifying hours with heavy traffic and adverse weather. |
-| [task1b_regression_logging.py](task1b_regression_logging.py) | Compares linear regression and K-nearest neighbours (KNN) for estimating hourly traffic volume. |
-| [task2a_kmeans_clustering.py](task2a_kmeans_clustering.py) | Groups hours by time of day, weather and traffic volume, then checks whether the clusters remain stable across runs. |
-| [task2b_association_rule_mining.py](task2b_association_rule_mining.py) | Uses Apriori to identify combinations of day type, time and weather associated with different traffic levels. |
-| [task3_input_scaler.joblib](task3_input_scaler.joblib) | Stores the feature order and scaling values fitted to the Task 3 training data. |
-| [task3_lstm_lime.py](task3_lstm_lime.py) | Trains an LSTM to forecast traffic one hour ahead and uses LIME to explain individual predictions. |
-| [task3_lstm_model.keras](task3_lstm_model.keras) | Stores the trained LSTM that uses the previous 24 hours to predict the next hour's traffic volume. |
-| [task4_mlflow.py](task4_mlflow.py) | Records model settings, metrics and files in MLflow and evaluates the saved Task 3 model with its matching scaler. |
-| [task5_traffic_recommendation_system.py](task5_traffic_recommendation_system.py) | Ranks departure windows using the selected day, weather and travel preferences, and compares the results with KNN estimates. |
-| [task6_mlops.py](task6_mlops.py) | Demonstrates model versioning, FastAPI predictions, drift monitoring and PASS or ALERT decisions. |
-| [task7_Responsible_AI.pdf](task7_Responsible_AI.pdf) | Reviews bias, fairness, the limits of the traffic risk proxy, model governance and sustainability. |
+| [README.md] | Explains the project structure, required inputs and steps for running each task. |
+| [task1a_classification_logging.py]| Compares logistic regression and random forest for identifying hours with heavy traffic and adverse weather. |
+| [task1b_regression_logging.py] | Compares linear regression and K-nearest neighbours (KNN) for estimating hourly traffic volume. |
+| [task2a_kmeans_clustering.py] | Groups hours by time of day, weather and traffic volume, then checks whether the clusters remain stable across runs. |
+| [task2b_association_rule_mining.py] | Uses Apriori to identify combinations of day type, time and weather associated with different traffic levels. |
+| [task3_input_scaler.joblib] | Stores the feature order and scaling values fitted to the Task 3 training data. |
+| [task3_lstm_lime.py] | Trains an LSTM to forecast traffic one hour ahead and uses LIME to explain individual predictions. |
+| [task3_lstm_model.keras] | Stores the trained LSTM that uses the previous 24 hours to predict the next hour's traffic volume. |
+| [task4_mlflow.py] | Records model settings, metrics and files in MLflow and evaluates the saved Task 3 model with its matching scaler. |
+| [task5_traffic_recommendation_system.py] | Ranks departure windows using the selected day, weather and travel preferences, and compares the results with KNN estimates. |
+| [task6_mlops.py] | Demonstrates model versioning, FastAPI predictions, drift monitoring and PASS or ALERT decisions. |
+| [task7_Responsible_AI.pdf] | Reviews bias, fairness, the limits of the traffic risk proxy, model governance and sustainability. |
 
 The Colab notebooks, Task 5 command-line utility and full Task 6 application folder used in Section 7 are separate from the files listed above.
 
