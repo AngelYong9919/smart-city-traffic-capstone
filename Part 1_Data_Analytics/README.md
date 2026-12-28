@@ -81,6 +81,9 @@ Consequently, severe weather conditions occurring alongside other weather condit
 may be underrepresented. A severity-based weather classification approach will be evaluated during
 Part 2 to determine whether prioritising adverse weather conditions improves the representation of
 weather-related traffic patterns and supports subsequent predictive modelling.
+- Part 1 retains the original holiday values without forward-filling them.
+As a result, some hours on a public holiday may be unlabelled.
+Part 2 will address this during data preparation.
 
 
 
