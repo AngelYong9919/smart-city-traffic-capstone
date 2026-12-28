@@ -1,0 +1,19 @@
+2026-12-27 04:09:19,163 | ERROR | 719731899 | Charts stopped. Check Task 2. Dates before 2018 must be train and later dates must be test.
+Traceback (most recent call last):
+  File "/tmp/ipykernel_700/719731899.py", line 5, in main
+    df = load_training_data()
+  File "/tmp/ipykernel_700/49052424.py", line 13, in load_training_data
+    raise ValueError("Check Task 2. Dates before 2018 must be train and later dates must be test.")
+ValueError: Check Task 2. Dates before 2018 must be train and later dates must be test.
+2026-12-27 04:10:39,191 | INFO | 49052424 | Loaded sample_data/traffic_features.csv | 40575 rows | 34042 training hours | 6533 test hours excluded
+2026-12-27 04:10:39,511 | INFO | 1707294635 | Figure saved: figures/1_hourly_weekday_weekend.png
+2026-12-27 04:10:39,902 | INFO | 1707294635 | Figure saved: figures/2_congestion_heatmap.png
+2026-12-27 04:10:40,178 | INFO | 1707294635 | Figure saved: figures/3_weather_and_traffic.png
+2026-12-27 04:10:40,713 | INFO | 1707294635 | Figure saved: figures/4_temperature_and_traffic.png
+2026-12-27 04:10:40,714 | INFO | 719731899 | All 4 figures created.
+2026-12-27 04:11:05,049 | INFO | 49052424 | Loaded sample_data/traffic_features.csv | 40575 rows | 34042 training hours | 6533 test hours excluded
+2026-12-27 04:11:05,306 | INFO | 1707294635 | Figure saved: figures/1_hourly_weekday_weekend.png
+2026-12-27 04:11:05,710 | INFO | 1707294635 | Figure saved: figures/2_congestion_heatmap.png
+2026-12-27 04:11:05,957 | INFO | 1707294635 | Figure saved: figures/3_weather_and_traffic.png
+2026-12-27 04:11:06,449 | INFO | 1707294635 | Figure saved: figures/4_temperature_and_traffic.png
+2026-12-27 04:11:06,450 | INFO | 719731899 | All 4 figures created.

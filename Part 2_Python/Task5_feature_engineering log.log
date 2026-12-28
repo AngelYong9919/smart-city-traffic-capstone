@@ -1,0 +1,10 @@
+2026-12-27 04:06:09,498 | INFO | 3067334942 | Loaded traffic_clean.csv.
+2026-12-27 04:06:09,575 | INFO | 2915718223 | Shape before feature engineering: 40575 rows, 29 columns
+2026-12-27 04:06:09,583 | INFO | 2915718223 | Training rows: 34042. Test rows: 6533.
+2026-12-27 04:06:09,600 | INFO | 773652305 | Time features added.
+2026-12-27 04:06:09,647 | INFO | 1920133240 | Weather features added, including 11 one-hot columns.
+2026-12-27 04:06:09,654 | INFO | 1122759140 | Scaled features added: temp_scaled, rain_scaled, clouds_scaled.
+2026-12-27 04:06:09,668 | INFO | 3971802503 | Congestion targets added: congestion_level, is_congested.
+2026-12-27 04:06:09,677 | INFO | 2424977306 | Dropped 14 checking columns not needed for machine learning.
+2026-12-27 04:06:09,724 | INFO | 2915718223 | Shape after feature engineering: 40575 rows, 47 columns
+2026-12-27 04:06:13,040 | INFO | 2915718223 | Saved traffic_features.csv and traffic_inputs.csv (32 predictors).

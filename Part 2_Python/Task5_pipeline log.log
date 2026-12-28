@@ -1,0 +1,31 @@
+2026-12-27 04:03:07,656 | INFO | 1551620245 | Starting the I-94 traffic pipeline.
+2026-12-27 04:03:07,657 | INFO | 1293558296 | Schema passed. All nine required columns are present.
+2026-12-27 04:03:07,754 | INFO | 24951405 | Rows affected = 0. Skipped blank CSV lines.
+2026-12-27 04:03:07,778 | INFO | 1293558296 | Loaded 48204 rows and 9 columns from Metro_Interstate_Traffic_Volume.csv.
+2026-12-27 04:03:07,868 | INFO | 24951405 | Rows affected = 0. Standardised holiday spacing, spelling, case or blanks.
+2026-12-27 04:03:07,931 | INFO | 24951405 | Rows affected = 0. Standardised weather_main spacing, spelling, case or blanks.
+2026-12-27 04:03:08,006 | WARNING | 24951405 | Rows affected = 1730. Standardised weather_description spacing, spelling, case or blanks.
+2026-12-27 04:03:08,025 | INFO | 1551620245 | All dates are valid and fall on the hour.
+2026-12-27 04:03:08,057 | INFO | 1551620245 | Validated traffic counts.
+2026-12-27 04:03:08,078 | INFO | 24951405 | Rows affected = 0. Marked unreadable or missing temp for repair.
+2026-12-27 04:03:08,098 | INFO | 24951405 | Rows affected = 0. Marked unreadable or missing rain_1h for repair.
+2026-12-27 04:03:08,125 | INFO | 24951405 | Rows affected = 0. Marked unreadable or missing snow_1h for repair.
+2026-12-27 04:03:08,156 | INFO | 24951405 | Rows affected = 0. Marked unreadable or missing clouds_all for repair.
+2026-12-27 04:03:08,202 | WARNING | 24951405 | Rows affected = 17. Removed rows identical across all nine fields.
+2026-12-27 04:03:08,215 | INFO | 1551620245 | Classified all reports using the three weather priorities.
+2026-12-27 04:03:11,048 | WARNING | 24951405 | Rows affected = 2245. Selected a higher-priority weather report for the hour.
+2026-12-27 04:03:11,062 | WARNING | 24951405 | Rows affected = 7612. Combined repeated timestamps to avoid double counting.
+2026-12-27 04:03:11,087 | INFO | 1551620245 | Hourly weather totals: {'Normal Weather': 31854, 'Low Visibility': 4924, 'Severe Weather': 3797}
+2026-12-27 04:03:11,156 | INFO | 24951405 | Rows affected = 0. Recovered a tag from another report at the same time.
+2026-12-27 04:03:11,219 | WARNING | 24951405 | Rows affected = 1150. Carried the holiday label forward within its date.
+2026-12-27 04:03:11,242 | INFO | 1551620245 | Tagged holiday hours: 1203
+2026-12-27 04:03:11,254 | DEBUG | 1551620245 | temp has 10 missing or out-of-range readings.
+2026-12-27 04:03:11,257 | WARNING | 24951405 | Rows affected = 4. 2014-01 missing or out-of-range temp replaced with median 259.91 from 699 valid hours.
+2026-12-27 04:03:11,264 | WARNING | 24951405 | Rows affected = 6. 2014-02 missing or out-of-range temp replaced with median 259.52 from 666 valid hours.
+2026-12-27 04:03:11,268 | DEBUG | 1551620245 | rain_1h has 1 missing or out-of-range readings.
+2026-12-27 04:03:11,270 | WARNING | 24951405 | Rows affected = 1. 2016-07 missing or out-of-range rain_1h replaced with median 1.02 from 33 valid hours.
+2026-12-27 04:03:11,272 | DEBUG | 1551620245 | snow_1h has 0 missing or out-of-range readings.
+2026-12-27 04:03:11,275 | DEBUG | 1551620245 | clouds_all has 0 missing or out-of-range readings.
+2026-12-27 04:03:11,276 | WARNING | 1551620245 | Kept and flagged 2 zero traffic counts for review.
+2026-12-27 04:03:11,282 | INFO | 1551620245 | Verified 40575 hours. Original total = 133518143. Total including estimates = 133518143.
+2026-12-27 04:03:12,027 | INFO | 1551620245 | Saved traffic_clean.csv. Pipeline completed successfully.
