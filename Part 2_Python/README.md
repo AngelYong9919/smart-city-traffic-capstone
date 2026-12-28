@@ -110,6 +110,13 @@ Each module uses `logging.getLogger(__name__)`. Each script configures its handl
 ## 8. Assumptions and Limitations
 
 - **Weather classification.** Part 1 retained the first weather report for each hour. Part 2 keeps all reported weather labels and prioritises severe weather, followed by low visibility and normal weather. This changed the primary weather condition for 2,245 hours while preserving the hourly traffic counts. Weather-specific results may therefore differ between the two parts.
+
+  | **Priority** | **Classification** | **Weather conditions** | **Justification** |
+  |---:|---|---|---|
+  | 3 | Severe Weather | Thunderstorm, Snow, Squall | Conditions with the potential to cause physical damage, reduce road traction, disrupt transportation and endanger road users. |
+  | 2 | Low Visibility | Fog, Mist, Haze, Smoke | Conditions that may reduce drivers' visibility and their ability to identify surrounding vehicles and obstacles. |
+  | 1 | Normal Weather | Drizzle, Rain, Clouds, Clear | Common weather conditions adopted as the baseline for traffic analysis. |
+
 - **Temperature and rainfall.** The pipeline replaced 10 invalid temperature readings with the median of valid readings from the same month and year. It replaced the single invalid rainfall reading with 1.02 mm, the median rainfall for July 2016 hours with measurable rain.
 - **Zero traffic volumes.** The pipeline retained and flagged the zero counts at 18:00 and 23:00 on 23 July 2016. Every hourly count from 09:00 through 23:00 was 24 vehicles or fewer. Replacing the zeros with the monthly median traffic volume would create two artificial spikes amid otherwise low counts. A road closure or sensor fault could explain the pattern, but the data cannot confirm the cause.
 - **Training and testing.** The charts and application use the 34,042 training hours. The 6,533 observations from 2018 are reserved for model evaluation in Part 3.
