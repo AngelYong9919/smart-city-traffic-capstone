@@ -51,7 +51,7 @@ from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 try:
     import lime
 except ImportError:
-#     %pip install -q lime==0.2.0.1
+     %pip install -q lime==0.2.0.1
 from lime.lime_base import LimeBase
 from lime.lime_tabular import RecurrentTabularExplainer
 
